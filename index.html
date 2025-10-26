@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdulTrack - Food Adulteration Detection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Add to your index.html head -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+    <!-- Header -->
+     
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-vial"></i>
+                <h1>AdulTrack</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#test">Test Food</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Detect Food Adulteration with AdulTrack</h2>
+            <p>AdulTrack empowers every consumer with a pocket-sized food lab—ensuring safer kitchens, trusted vendors, and a healthier India. It's not just detection, it's protection.</p>
+            <a href="#test" class="btn">Test Your Food Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>How AdulTrack Works</h2>
+                <p>Our smart device uses multiple sensors to detect common food adulterants quickly and accurately</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Conductivity Sensor</h3>
+                    <p>Detects adulterants like urea in milk and salts in sugar through electrical conductivity measurements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Color Sensor</h3>
+                    <p>Identifies artificial coloring agents like lead chromate in turmeric and metanil yellow in spices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <h3>pH Sensor</h3>
+                    <p>Measures acidity levels to detect adulterants like washing soda in milk and other dairy products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Section -->
+    <section class="test-section" id="test">
+        <div class="container">
+            <div class="section-title">
+                <h2>Test Your Food</h2>
+                <p>Select a food item and run a test to check for common adulterants</p>
+            </div>
+            <div class="test-container">
+                <div class="test-device">
+                    <h3>AdulTrack Device</h3>
+                    <div class="device-screen">
+                        <h4>Food Testing Interface</h4>
+                        <div class="result-indicator testing" id="resultIndicator">
+                            <i class="fas fa-question"></i>
+                        </div>
+                        <p id="resultText">Select a food item and click "Run Test"</p>
+                    </div>
+                    <div class="device-info">
+                        <p><i class="fas fa-battery-three-quarters"></i> Battery: 85%</p>
+                        <p><i class="fas fa-wifi"></i> Connected to App</p>
+                    </div>
+                </div>
+                <div class="test-controls">
+                    <div class="food-selector">
+                        <label>Select Food Item:</label>
+                        <div class="food-options">
+                            <div class="food-option" data-food="milk">
+                                <i class="fas fa-wine-bottle"></i>
+                                <p>Milk</p>
+                            </div>
+                            <div class="food-option" data-food="turmeric">
+                                <i class="fas fa-mortar-pestle"></i>
+                                <p>Turmeric</p>
+                            </div>
+                            <div class="food-option" data-food="salt">
+                                <i class="fas fa-cube"></i>
+                                <p>Salt</p>
+                            </div>
+                            <div class="food-option" data-food="sugar">
+                                <i class="fas fa-cubes"></i>
+                                <p>Sugar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn test-btn" id="runTest">Run Test</button>
+                    <div class="test-info">
+                        <h4>Common Adulterants Detected:</h4>
+                        <ul id="adulterantsList">
+                            <li>Select a food item to see detected adulterants</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section" id="results">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recent Test Results</h2>
+                <p>View your food safety test history and reports</p>
+            </div>
+            <div class="results-container" id="resultsContainer">
+                <!-- Results will be dynamically added here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AdulTrack</h3>
+                    <p>Empowering consumers with technology to ensure food safety and build a healthier India.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">How It Works</a></li>
+                        <li><a href="#test">Test Food</a></li>
+                        <li><a href="#results">Results</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> EEE Department, College Campus</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> contact@adultrack.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 AdulTrack - Food Safety Detection System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
